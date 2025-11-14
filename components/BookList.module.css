@@ -1,0 +1,117 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 3px solid #802B6B;
+}
+
+.title {
+  color: #802B6B;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 1rem;
+}
+
+.loadingContainer,
+.errorContainer {
+  text-align: center;
+  padding: 3rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+.loadingContainer {
+  background: linear-gradient(135deg, #f5f0f6 0%, #e8dce6 100%);
+  border: 2px solid #802B6B;
+}
+
+.errorContainer {
+  background: #ffe6e6;
+  border: 2px solid #ff4444;
+}
+
+.loadingText {
+  color: #802B6B;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.errorText {
+  color: #cc0000;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.bookGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.bookCard {
+  background: linear-gradient(135deg, #ffffff 0%, #f9f5fa 100%);
+  border: 2px solid #e0d0dd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(128, 43, 107, 0.1);
+}
+
+.bookCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(128, 43, 107, 0.25);
+  border-color: #802B6B;
+}
+
+.bookNumber {
+  display: inline-block;
+  background: #802B6B;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.bookTitle {
+  color: #2c2c2c;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+  min-height: 3rem;
+}
+
+.bookAuthor {
+  color: #802B6B;
+  font-size: 0.95rem;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bookAuthor::before {
+  content: "Autor:";
+  font-size: 1rem;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}

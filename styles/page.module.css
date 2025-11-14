@@ -1,0 +1,38 @@
+.main {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f5f9 0%, #e8dce6 100%);
+  padding: 2rem 1rem;
+}
+
+.header {
+  text-align: center;
+  padding: 2rem 1rem 3rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #802B6B 0%, #a83d8f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: #555;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+}
